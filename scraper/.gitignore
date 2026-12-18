@@ -1,0 +1,4 @@
+# Keys and local output
+.env
+results.json
+__pycache__/
